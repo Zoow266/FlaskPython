@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой блог - Достижения и навыки</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#about">О себе</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#progress">Прогресс</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="about">
+            <h1>Мои достижения и навыки</h1>
+            <article>
+                <h2>О себе</h2>
+                <p>Привет! Я изучаю веб-разработку и Flask. Здесь я делюсь своими достижениями и прогрессом в обучении.</p>
+                <img src="{{ url_for('static', filename='profile.svg') }}" alt="Мое фото" class="profile-img">
+            </article>
+        </section>
+        
+        <section id="skills">
+            <h2>Мои навыки</h2>
+            <div class="skills-container">
+                <div class="skill-item">
+                    <strong>Python</strong>
+                    <span>Продвинутый уровень</span>
+                </div>
+                <div class="skill-item">
+                    <strong>Flask</strong>
+                    <span>Изучаю</span>
+                </div>
+                <div class="skill-item">
+                    <strong>HTML/CSS</strong>
+                    <span>Средний уровень</span>
+                </div>
+            </div>
+        </section>
+        
+        <section id="progress">
+            <h2>Прогресс по дисциплинам</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Тема дисциплины</th>
+                        <th>Процент выполнения темы</th>
+                        <th>Процент выполнения ДЗ</th>
+                        <th>Комментарии к теме</th>
+                        <th>Тема 2</th>
+                        <th>Процент темы 2</th>
+                        <th>Процент ДЗ темы 2</th>
+                        <th>Комментарии темы 2</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Основы Flask</td>
+                        <td>100%</td>
+                        <td>100%</td>
+                        <td>Отлично освоил базовые концепции Flask</td>
+                        <td>HTML & CSS</td>
+                        <td>90%</td>
+                        <td>85%</td>
+                        <td>Хорошо понимаю верстку, нужно больше практики</td>
+                    </tr>
+                    <tr>
+                        <td>Работа с шаблонами</td>
+                        <td>95%</td>
+                        <td>90%</td>
+                        <td>Jinja2 шаблоны понятны и удобны</td>
+                        <td>Базы данных</td>
+                        <td>80%</td>
+                        <td>75%</td>
+                        <td>SQLAlchemy требует дополнительного изучения</td>
+                    </tr>
+                    <tr>
+                        <td>Формы и валидация</td>
+                        <td>85%</td>
+                        <td>80%</td>
+                        <td>Нужно больше практики с WTForms</td>
+                        <td>Аутентификация</td>
+                        <td>70%</td>
+                        <td>65%</td>
+                        <td>Flask-Login изучен, но нужна практика</td>
+                    </tr>
+                    <tr>
+                        <td>REST API</td>
+                        <td>60%</td>
+                        <td>55%</td>
+                        <td>Только начал изучение</td>
+                        <td>Тестирование</td>
+                        <td>50%</td>
+                        <td>45%</td>
+                        <td>Требуется углубленное изучение</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Мой блог. Все права защищены.</p>
+    </footer>
+</body>
+</html>
+

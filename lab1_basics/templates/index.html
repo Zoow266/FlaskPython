@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Добро пожаловать!</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Добро пожаловать на мой сайт!</h1>
+        <p>Это мое первое Flask приложение. Здесь я изучаю основы веб-разработки с использованием микрофреймворка Flask.</p>
+        <img src="{{ url_for('static', filename='image.svg') }}" alt="Изображение" class="main-image">
+    </div>
+</body>
+</html>
+
